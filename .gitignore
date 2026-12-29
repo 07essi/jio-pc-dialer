@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+pjproject/
+pjsip-inst/
+jio_gui
+jio_sip
+*.o
